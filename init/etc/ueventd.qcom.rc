@@ -378,6 +378,12 @@ subsystem mem_buf_vm
 # Kmsg device
 /dev/kmsg                                               0620   root       system
 
+# Display backlight
+/sys/class/backlight/panel0-backlight    brightness        0644    system    system
+/sys/class/backlight/panel0-backlight    max_brightness    0444    system    system
+/sys/class/backlight/panel1-backlight    brightness        0644    system    system
+/sys/class/backlight/panel1-backlight    max_brightness    0444    system    system
+
 # LED class devices
 /sys/class/leds/red      delay_on     0640    system    system
 /sys/class/leds/red      delay_off    0640    system    system
