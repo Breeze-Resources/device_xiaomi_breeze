@@ -40,4 +40,6 @@
         <item>257</item>
         <item>258</item>
     </integer-array>
+    <!-- Show the cycle count reported by the battery health HAL. -->
+    <bool name="config_show_battery_cycle_count" translatable="false">true</bool>
 </resources>
