@@ -29,8 +29,8 @@ PRODUCT_MODEL := 24066PC95I
 PRODUCT_MANUFACTURER := Xiaomi
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="breeze-user 16 BP2A.250605.031.A3 OS3.0.302.0.WNUINXM release-keys" \
-    BuildFingerprint=POCO/breeze_p_in/breeze:16/BP2A.250605.031.A3/OS3.0.302.0.WNUINXM:user/release-keys \
+    BuildDesc="breeze-user 16 BP2A.250605.031.A3 OS3.0.304.0.WNUINXM release-keys" \
+    BuildFingerprint=POCO/breeze_p_in/breeze:16/BP2A.250605.031.A3/OS3.0.304.0.WNUINXM:user/release-keys \
     DeviceName=breeze \
     DeviceProduct=breeze_p_in
 

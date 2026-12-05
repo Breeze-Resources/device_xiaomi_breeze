@@ -1,4 +1,4 @@
-# Unpinned blobs from breeze-user 16 BP2A.250605.031.A3 OS3.0.302.0.WNUINXM release-keys
+# Unpinned blobs from breeze-user 16 BP2A.250605.031.A3 OS3.0.304.0.WNUINXM release-keys
 
 # ACDB
 vendor/etc/acdbdata/nn_ns_models/fai__2.0.0_0.1__3.0.0_0.0__eai_1.36_enpu2.pmd
