@@ -103,6 +103,8 @@ on boot
     chown system /sys/devices/system/cpu/hyp_core_ctl/hcc_min_freq
     chmod 0664 /sys/class/qcom-battery/input_suspend
     chown system /sys/class/qcom-battery/input_suspend
+    chown system system /sys/class/power_supply/battery/night_charging
+    chmod 0660 /sys/class/power_supply/battery/night_charging
     #USB controller configuration
     setprop vendor.usb.controller a600000.dwc3
     chown system system /sys/class/thermal/thermal_message/sconfig

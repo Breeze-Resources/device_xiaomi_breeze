@@ -1,0 +1,7 @@
+typeattribute breeze_parts_app coredomain;
+
+app_domain(breeze_parts_app)
+
+allow breeze_parts_app app_api_service:service_manager find;
+allow breeze_parts_app system_app_data_file:dir create_dir_perms;
+allow breeze_parts_app system_app_data_file:file create_file_perms;

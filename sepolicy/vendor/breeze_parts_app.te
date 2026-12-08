@@ -1,0 +1,10 @@
+type vendor_sysfs_breeze_night_charging, fs_type, sysfs_type;
+allow vendor_init vendor_sysfs_breeze_night_charging:file setattr;
+
+allow breeze_parts_app vendor_sysfs_battery_supply:dir search;
+allow breeze_parts_app vendor_sysfs_battery_supply:lnk_file read;
+allow breeze_parts_app vendor_sysfs_breeze_night_charging:file { getattr open read write };
+
+allow breeze_parts_app vendor_sysfs_graphics:dir search;
+allow breeze_parts_app vendor_sysfs_graphics:lnk_file read;
+allow breeze_parts_app vendor_sysfs_graphics:file { getattr open read };

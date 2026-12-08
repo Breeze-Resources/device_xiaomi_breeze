@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="parts_title">Xiaomi Parts</string>
+    <string name="parts_summary">Device-specific charging and display settings</string>
+    <string name="battery_title">Battery</string>
+    <string name="night_charging_title">Night charging</string>
+    <string name="night_charging_summary" formatted="false">Hold the battery near 80% during overnight charging</string>
+    <string name="display_title">Display</string>
+    <string name="measured_fps_title">Measured frame rate</string>
+    <string name="measured_fps_summary">%1$s fps · Tap to refresh</string>
+    <string name="unavailable">Unavailable</string>
+    <string name="write_failed">Couldn’t change night charging</string>
+</resources>
