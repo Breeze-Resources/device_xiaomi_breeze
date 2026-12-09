@@ -39,10 +39,6 @@ get_prop(breeze_parts_app, tp_grip_prop)
 allow breeze_parts_app sysfs_zram:dir r_dir_perms;
 allow breeze_parts_app sysfs_zram:file r_file_perms;
 
-# UFS Storage Health
-allow breeze_parts_app sysfs_ufs_health:dir r_dir_perms;
-allow breeze_parts_app sysfs_ufs_health:file rw_file_perms;
-
 # Xiaomi Thermal & sensors telemetry
 allow breeze_parts_app sysfs_thermal:dir r_dir_perms;
 allow breeze_parts_app sysfs_thermal:file rw_file_perms;
