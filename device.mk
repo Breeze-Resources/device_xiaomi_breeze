@@ -436,3 +436,6 @@ PRODUCT_COPY_FILES += \
 
 # Xiaomi Parts
 PRODUCT_PACKAGES += BreezeParts
+
+# MiuiCamera
+$(call inherit-product-if-exists, device/xiaomi/breeze-miuicamera/device.mk)
