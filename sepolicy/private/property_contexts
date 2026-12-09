@@ -1,0 +1,2 @@
+sys.parts. u:object_r:parts_prop:s0 prefix
+sys.tp.grip_enable u:object_r:tp_grip_prop:s0 exact string

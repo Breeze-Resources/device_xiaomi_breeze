@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/thermal_title">
+
+    <com.android.settingslib.widget.TopIntroPreference
+        android:key="thermal_intro"
+        android:title="@string/thermal_summary" />
+
+    <PreferenceCategory
+        android:key="thermal_xiaomi_category"
+        android:title="@string/thermal_xiaomi_section">
+
+        <ListPreference
+            android:key="thermal_global_sconfig"
+            android:icon="@drawable/ic_thermal_settings"
+            android:title="@string/thermal_global_mode_title"
+            android:dialogTitle="@string/thermal_global_mode_title"
+            android:persistent="false" />
+
+        <SwitchPreferenceCompat
+            android:key="thermal_boost"
+            android:icon="@drawable/ic_fast_charging"
+            android:title="@string/thermal_boost_title"
+            android:summary="@string/thermal_boost_summary"
+            android:persistent="false" />
+
+        <SwitchPreferenceCompat
+            android:key="thermal_balance_mode"
+            android:icon="@drawable/ic_tune"
+            android:title="@string/thermal_balance_title"
+            android:summary="@string/thermal_balance_summary"
+            android:persistent="false" />
+
+    </PreferenceCategory>
+
+    <com.android.settingslib.widget.MainSwitchPreference
+        android:key="thermal_enable"
+        android:title="@string/thermal_enable"
+        android:persistent="false" />
+
+    <PreferenceCategory
+        android:key="thermal_apps"
+        android:title="@string/thermal_apps_title" />
+
+</PreferenceScreen>

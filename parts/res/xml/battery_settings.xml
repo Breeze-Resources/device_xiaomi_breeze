@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:title="@string/battery_title">
+
+    <com.android.settingslib.widget.TopIntroPreference
+        android:key="battery_intro"
+        android:title="@string/breeze_battery_summary" />
+
+    <PreferenceCategory
+        android:key="battery_controls_category"
+        android:title="@string/battery_controls_category">
+
+        <SwitchPreferenceCompat
+            android:key="night_charging"
+            android:icon="@drawable/ic_night_charging"
+            android:title="@string/night_charging_title"
+            android:summary="@string/night_charging_summary"
+            android:persistent="false" />
+
+        <SwitchPreferenceCompat
+            android:key="battery_bypass"
+            android:icon="@drawable/ic_bypass_charging"
+            android:title="@string/battery_bypass_title"
+            android:summary="@string/battery_bypass_summary"
+            android:persistent="false" />
+
+        <SwitchPreferenceCompat
+            android:key="battery_limit_enabled"
+            android:icon="@drawable/ic_charging_settings"
+            android:title="@string/battery_limit_title"
+            android:summary="@string/battery_limit_summary"
+            android:persistent="false" />
+
+        <org.lineageos.breezeparts.CustomSeekBarPreference
+            android:key="battery_limit_level"
+            android:title="@string/battery_limit_level_title"
+            android:max="99"
+            app:min="60"
+            app:interval="1"
+            app:units="%"
+            android:defaultValue="80"
+            android:persistent="false" />
+
+        <org.lineageos.breezeparts.CustomSeekBarPreference
+            android:key="battery_current_limit"
+            android:icon="@drawable/ic_charging_speed"
+            android:title="@string/battery_current_title"
+            android:summary="@string/battery_current_summary"
+            android:max="5"
+            app:min="0"
+            app:interval="1"
+            app:defaultValueText="@string/battery_current_full"
+            android:defaultValue="0"
+            android:persistent="false" />
+
+        <SwitchPreferenceCompat
+            android:key="battery_apply_on_boot"
+            android:icon="@drawable/ic_restart"
+            android:title="@string/apply_on_boot_title"
+            android:summary="@string/battery_apply_on_boot_summary"
+            android:persistent="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="battery_status_category"
+        android:title="@string/battery_status_title">
+
+        <Preference
+            android:key="battery_status"
+            android:icon="@drawable/ic_info_outline"
+            android:title="@string/battery_health"
+            android:selectable="false"
+            android:persistent="false" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

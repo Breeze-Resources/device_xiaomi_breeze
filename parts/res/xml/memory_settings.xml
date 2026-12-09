@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:title="@string/memory_title">
+
+    <com.android.settingslib.widget.TopIntroPreference
+        android:key="memory_intro"
+        android:title="@string/breeze_memory_summary" />
+
+    <PreferenceCategory
+        android:key="memory_status_category"
+        android:title="@string/memory_status_category">
+
+        <Preference
+            android:key="memory_status"
+            android:icon="@drawable/ic_memory"
+            android:title="@string/memory_status_title"
+            android:selectable="false"
+            android:persistent="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="memory_tuning_category"
+        android:title="@string/memory_tuning_category">
+
+        <org.lineageos.breezeparts.CustomSeekBarPreference
+            android:key="memory_swappiness"
+            android:icon="@drawable/ic_tune"
+            android:title="@string/memory_swappiness_title"
+            android:summary="@string/memory_swappiness_summary"
+            android:max="200"
+            app:min="0"
+            app:interval="10"
+            android:defaultValue="100"
+            android:persistent="false" />
+
+        <org.lineageos.breezeparts.CustomSeekBarPreference
+            android:key="memory_cache_pressure"
+            android:icon="@drawable/ic_tune"
+            android:title="@string/memory_cache_title"
+            android:summary="@string/memory_cache_summary"
+            android:max="200"
+            app:min="50"
+            app:interval="10"
+            android:defaultValue="100"
+            android:persistent="false" />
+
+        <com.android.settingslib.widget.ButtonPreference
+            android:key="memory_reset"
+            android:title="@string/memory_reset"
+            android:gravity="end"
+            app:buttonPreferenceType="outline"
+            app:buttonPreferenceSize="normal" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

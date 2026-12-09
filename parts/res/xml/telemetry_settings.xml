@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/telemetry_title">
+
+    <com.android.settingslib.widget.TopIntroPreference
+        android:key="telemetry_intro"
+        android:title="@string/breeze_telemetry_summary" />
+
+    <PreferenceCategory
+        android:key="telemetry_cpu_category"
+        android:title="@string/telemetry_cpu_section">
+
+        <Preference
+            android:key="telemetry_cpu"
+            android:icon="@drawable/ic_cpu_core"
+            android:title="@string/telemetry_cpu_section"
+            android:selectable="false"
+            android:persistent="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="telemetry_gpu_category"
+        android:title="@string/telemetry_gpu_section">
+
+        <Preference
+            android:key="telemetry_gpu"
+            android:icon="@drawable/ic_gpu"
+            android:title="@string/telemetry_gpu_section"
+            android:selectable="false"
+            android:persistent="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="telemetry_battery_category"
+        android:title="@string/telemetry_battery_section">
+
+        <Preference
+            android:key="telemetry_battery"
+            android:icon="@drawable/ic_charging_settings"
+            android:title="@string/telemetry_battery_section"
+            android:selectable="false"
+            android:persistent="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="telemetry_memory_category"
+        android:title="@string/telemetry_memory_section">
+
+        <Preference
+            android:key="telemetry_memory"
+            android:icon="@drawable/ic_memory"
+            android:title="@string/telemetry_memory_section"
+            android:selectable="false"
+            android:persistent="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="telemetry_display_category"
+        android:title="@string/telemetry_display_section">
+
+        <Preference
+            android:key="telemetry_display"
+            android:icon="@drawable/ic_refresh_rate"
+            android:title="@string/measured_fps_title"
+            android:selectable="false"
+            android:persistent="false" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

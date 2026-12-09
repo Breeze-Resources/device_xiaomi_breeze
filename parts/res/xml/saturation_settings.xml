@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:title="@string/saturation_title">
+
+    <com.android.settingslib.widget.TopIntroPreference
+        android:key="saturation_intro"
+        android:title="@string/saturation_summary" />
+
+    <PreferenceCategory
+        android:key="saturation_controls_category"
+        android:title="@string/saturation_title">
+
+        <org.lineageos.breezeparts.CustomSeekBarPreference
+            android:key="saturation_slider"
+            android:icon="@drawable/ic_saturation_tile"
+            android:title="@string/saturation_title"
+            android:max="200"
+            app:min="0"
+            app:interval="1"
+            app:units="%"
+            app:continuousUpdates="true"
+            android:defaultValue="100"
+            android:persistent="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="saturation_presets_category"
+        android:title="@string/saturation_preset_title">
+
+        <com.android.settingslib.widget.SegmentedButtonPreference
+            android:key="saturation_presets"
+            android:persistent="false" />
+
+        <com.android.settingslib.widget.ButtonPreference
+            android:key="saturation_add_tile"
+            android:title="@string/tile_add"
+            android:gravity="end"
+            app:buttonPreferenceType="outline"
+            app:buttonPreferenceSize="normal" />
+
+    </PreferenceCategory>
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="saturation_footer"
+        android:title="@string/saturation_footer_summary"
+        android:selectable="false" />
+
+</PreferenceScreen>

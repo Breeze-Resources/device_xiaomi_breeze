@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/touch_title">
+
+    <com.android.settingslib.widget.TopIntroPreference
+        android:key="touch_intro"
+        android:title="@string/breeze_touch_summary" />
+
+    <PreferenceCategory
+        android:key="touch_xiaomi_category"
+        android:title="@string/touch_xiaomi_section">
+
+        <ListPreference
+            android:key="touch_grip_rejection"
+            android:icon="@drawable/ic_touch"
+            android:title="@string/touch_grip_title"
+            android:dialogTitle="@string/touch_grip_title"
+            android:entries="@array/touch_grip_entries"
+            android:entryValues="@array/touch_grip_values"
+            android:persistent="false" />
+
+        <SwitchPreferenceCompat
+            android:key="touch_dt2w"
+            android:icon="@drawable/ic_display_features"
+            android:title="@string/touch_dt2w_title"
+            android:summary="@string/touch_dt2w_summary"
+            android:persistent="false" />
+
+    </PreferenceCategory>
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="touch_footer"
+        android:title="@string/touch_footer_summary"
+        android:selectable="false" />
+
+</PreferenceScreen>

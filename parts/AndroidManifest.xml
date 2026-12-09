@@ -1,18 +1,59 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
     package="org.lineageos.breezeparts"
+    android:versionCode="1"
+    android:versionName="1.0"
     android:sharedUserId="android.uid.system">
+
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.ACCESS_SURFACE_FLINGER" />
+    <uses-permission android:name="android.permission.INTERACT_ACROSS_USERS_FULL" />
+    <uses-permission android:name="android.permission.WRITE_SETTINGS" />
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" />
+    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" />
+    <uses-permission android:name="android.permission.DEVICE_POWER" />
+    <uses-permission android:name="android.permission.MANAGE_ACTIVITY_TASKS" />
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+
+    <uses-sdk
+        android:minSdkVersion="29"
+        android:targetSdkVersion="35" />
 
     <application
+        android:label="@string/parts_title"
+        android:icon="@drawable/ic_parts"
+        android:persistent="true"
         android:allowBackup="false"
         android:defaultToDeviceProtectedStorage="true"
         android:directBootAware="true"
-        android:label="@string/parts_title"
-        android:theme="@android:style/Theme.DeviceDefault">
+        android:theme="@style/Theme.SubSettingsBase.Expressive">
+
+        <receiver
+            android:name=".ApplyOnBootReceiver"
+            android:exported="true"
+            android:permission="android.permission.RECEIVE_BOOT_COMPLETED">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </receiver>
+
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:authorities="${applicationId}.androidx-startup"
+            tools:replace="android:authorities" />
+
+        <!-- Xiaomi Parts main dashboard -->
         <activity
-            android:name=".PartsActivity"
+            android:name=".BreezePartsActivity"
+            android:label="@string/parts_title"
             android:exported="true">
             <intent-filter>
                 <action android:name="com.android.settings.action.IA_SETTINGS" />
@@ -26,13 +67,99 @@
             <meta-data
                 android:name="com.android.settings.icon"
                 android:resource="@drawable/ic_parts" />
+            <meta-data
+                android:name="com.android.settings.order"
+                android:value="-1000000" />
         </activity>
-        <receiver
-            android:name=".BootReceiver"
-            android:exported="false">
+
+        <!-- CPU / Kernel Manager -->
+        <activity
+            android:name=".kernelmanager.KernelManagerActivity"
+            android:label="@string/kernel_manager_title"
+            android:exported="false" />
+
+        <!-- Core Control -->
+        <activity
+            android:name=".corecontrol.CoreControlActivity"
+            android:label="@string/core_control_title"
+            android:exported="false" />
+
+        <!-- GPU Manager -->
+        <activity
+            android:name=".gpumanager.GpuManagerActivity"
+            android:label="@string/gpu_manager_title"
+            android:exported="false" />
+
+        <!-- Live System Telemetry -->
+        <activity
+            android:name=".telemetry.TelemetryActivity"
+            android:label="@string/telemetry_title"
+            android:exported="false" />
+
+        <!-- Per-App Refresh Rate -->
+        <activity
+            android:name=".refreshrate.RefreshRateActivity"
+            android:label="@string/refresh_rate_title"
+            android:exported="false" />
+
+        <!-- Xiaomi Thermal Profiles -->
+        <activity
+            android:name=".thermal.ThermalProfilesActivity"
+            android:label="@string/thermal_title"
+            android:exported="false" />
+
+        <!-- Xiaomi Touch Control -->
+        <activity
+            android:name=".touch.TouchSettingsActivity"
+            android:label="@string/touch_title"
+            android:exported="false" />
+
+        <!-- Display Saturation -->
+        <activity
+            android:name=".saturation.SaturationActivity"
+            android:label="@string/saturation_title"
+            android:exported="false" />
+
+        <service
+            android:name=".saturation.SaturationTileService"
+            android:label="@string/saturation_title"
+            android:icon="@drawable/ic_saturation_tile"
+            android:exported="true"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
             <intent-filter>
-                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
             </intent-filter>
-        </receiver>
+        </service>
+
+        <!-- Clear Speaker -->
+        <activity
+            android:name=".speaker.ClearSpeakerActivity"
+            android:label="@string/clear_speaker_title"
+            android:exported="false" />
+
+        <!-- Xiaomi Battery & Charging -->
+        <activity
+            android:name=".battery.BatteryActivity"
+            android:label="@string/battery_title"
+            android:exported="false" />
+
+        <!-- Memory & ZRAM -->
+        <activity
+            android:name=".memory.MemoryActivity"
+            android:label="@string/memory_title"
+            android:exported="false" />
+
+        <!-- UFS Storage Health -->
+        <activity
+            android:name=".storage.StorageHealthActivity"
+            android:label="@string/storage_health_title"
+            android:exported="false" />
+
+        <!-- Unified Per-App Profile Monitor -->
+        <service
+            android:name=".profiles.AppProfileMonitorService"
+            android:directBootAware="true"
+            android:exported="false" />
+
     </application>
 </manifest>

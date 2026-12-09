@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/parts_title">
+
+    <com.android.settingslib.widget.TopIntroPreference
+        android:key="parts_intro"
+        android:title="@string/breeze_parts_description" />
+
+    <PreferenceCategory
+        android:key="category_performance"
+        android:title="@string/parts_category_performance">
+
+        <Preference
+            android:key="kernel_manager"
+            android:icon="@drawable/ic_kernel_manager"
+            android:title="@string/kernel_manager_title"
+            android:summary="@string/breeze_kernel_manager_summary"
+            android:persistent="false" />
+
+        <Preference
+            android:key="gpu_manager"
+            android:icon="@drawable/ic_gpu"
+            android:title="@string/gpu_manager_title"
+            android:summary="@string/breeze_gpu_manager_summary"
+            android:persistent="false" />
+
+        <Preference
+            android:key="core_control"
+            android:icon="@drawable/ic_cpu_core"
+            android:title="@string/core_control_title"
+            android:summary="@string/breeze_core_control_summary"
+            android:persistent="false" />
+
+        <Preference
+            android:key="live_telemetry"
+            android:icon="@drawable/ic_telemetry"
+            android:title="@string/telemetry_title"
+            android:summary="@string/breeze_telemetry_summary"
+            android:persistent="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="category_xiaomi_gaming"
+        android:title="@string/parts_category_gaming_profiles">
+
+        <Preference
+            android:key="thermal_profiles"
+            android:icon="@drawable/ic_thermal_settings"
+            android:title="@string/thermal_title"
+            android:summary="@string/breeze_thermal_engine_summary"
+            android:persistent="false" />
+
+        <Preference
+            android:key="refresh_rate"
+            android:icon="@drawable/ic_refresh_rate"
+            android:title="@string/refresh_rate_title"
+            android:summary="@string/breeze_refresh_rate_summary"
+            android:persistent="false" />
+
+        <Preference
+            android:key="touch_settings"
+            android:icon="@drawable/ic_touch"
+            android:title="@string/touch_title"
+            android:summary="@string/breeze_touch_summary"
+            android:persistent="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="category_display_audio"
+        android:title="@string/parts_category_display_audio">
+
+        <Preference
+            android:key="saturation"
+            android:icon="@drawable/ic_saturation_tile"
+            android:title="@string/breeze_display_labs_title"
+            android:summary="@string/breeze_display_labs_summary"
+            android:persistent="false" />
+
+        <Preference
+            android:key="dolby"
+            android:icon="@drawable/ic_dolby"
+            android:title="@string/dolby_shortcut_title"
+            android:summary="@string/breeze_dolby_summary"
+            android:persistent="false">
+            <intent
+                android:action="android.intent.action.MAIN"
+                android:targetPackage="org.lunaris.dolby"
+                android:targetClass="org.lunaris.dolby.ui.DolbyActivity" />
+        </Preference>
+
+        <Preference
+            android:key="clear_speaker"
+            android:icon="@drawable/ic_clear_speaker"
+            android:title="@string/clear_speaker_title"
+            android:summary="@string/breeze_clear_speaker_summary"
+            android:persistent="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="category_battery_storage"
+        android:title="@string/parts_category_battery_storage">
+
+        <Preference
+            android:key="battery"
+            android:icon="@drawable/ic_charging_settings"
+            android:title="@string/battery_title"
+            android:summary="@string/breeze_battery_summary"
+            android:persistent="false" />
+
+        <Preference
+            android:key="memory"
+            android:icon="@drawable/ic_memory"
+            android:title="@string/memory_title"
+            android:summary="@string/breeze_memory_summary"
+            android:persistent="false" />
+
+        <Preference
+            android:key="storage_health"
+            android:icon="@drawable/ic_storage_health"
+            android:title="@string/storage_health_title"
+            android:summary="@string/breeze_storage_health_summary"
+            android:persistent="false" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

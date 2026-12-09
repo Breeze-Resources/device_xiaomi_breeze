@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:title="@string/storage_health_title">
+
+    <com.android.settingslib.widget.TopIntroPreference
+        android:key="storage_intro"
+        android:title="@string/onyx_storage_health_summary" />
+
+    <PreferenceCategory
+        android:key="storage_capacity_category"
+        android:title="@string/storage_capacity_title">
+
+        <Preference
+            android:key="storage_capacity"
+            android:icon="@drawable/ic_storage_health"
+            android:title="@string/storage_capacity_title"
+            android:selectable="false"
+            android:persistent="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="storage_ufs_category"
+        android:title="@string/storage_ufs_details">
+
+        <Preference
+            android:key="storage_ufs_info"
+            android:icon="@drawable/ic_info_outline"
+            android:title="@string/storage_ufs_details"
+            android:selectable="false"
+            android:persistent="false" />
+
+        <com.android.settingslib.widget.ButtonPreference
+            android:key="storage_manual_gc"
+            android:title="@string/storage_manual_gc_title"
+            android:gravity="end"
+            app:buttonPreferenceType="filled"
+            app:buttonPreferenceSize="normal" />
+
+    </PreferenceCategory>
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="storage_footer"
+        android:title="@string/storage_health_readonly_footer"
+        android:selectable="false" />
+
+</PreferenceScreen>

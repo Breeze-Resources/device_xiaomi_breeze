@@ -1,14 +1,329 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- SPDX-License-Identifier: Apache-2.0 -->
-<resources>
-    <string name="parts_title">Xiaomi Parts</string>
-    <string name="parts_summary">Device-specific charging and display settings</string>
+<!--
+     Copyright (C) 2020 The LineageOS Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+
+    <!-- Parts Settings -->
+    <string name="app_title">Moto Parts</string>
+    <string name="tile_add">Add tile</string>
+    <string name="tile_added">Tile added</string>
+    <string name="tile_not_added">Tile not added</string>
+    <string name="tile_already_added">Tile already added</string>
+    <string name="tile_on">On</string>
+    <string name="tile_off">Off</string>
+
+    <!-- Thermal Profiles -->
+    <string name="thermal_title">Thermal profiles</string>
+    <string name="thermal_enable">Use thermal profiles</string>
+    <string name="thermal_summary">Per-app thermal profile configuration</string>
+    <string name="thermal_apps_title">Apps</string>
+    <string name="thermal_loading">Loading...</string>
+    <string name="thermal_default">Default</string>
+    <string name="thermal_benchmark">Benchmark</string>
+    <string name="thermal_browser">Browser</string>
+    <string name="thermal_camera">Camera</string>
+    <string name="thermal_dialer">Dialer</string>
+    <string name="thermal_gaming">Gaming</string>
+    <string name="thermal_navigation">Navigation</string>
+    <string name="thermal_streaming">Streaming</string>
+    <string name="thermal_video">Video</string>
+    <string name="thermal_reset">Reset to defaults</string>
+    <string name="thermal_reset_message">Are you sure you want to reset thermal profile for all apps?</string>
+
+    <!-- Clear Speaker -->
+    <string name="clear_speaker_title">Clear speaker</string>
+    <string name="clear_speaker_summary">Play a 30-second audio to clear the speaker</string>
+    <string name="clear_speaker_description">Run this feature once or twice if you find that your
+          speaker is lightly blocked by dust. Set media volume to maximum.\n\nIf the speaker is
+          blocked heavily, run this feature 2-5 times while shaking your device with the speaker
+          facing downwards.</string>
+
+    <!-- Saturation -->
+    <string name="saturation_title">Display Saturation</string>
+    <string name="saturation_summary">Control the saturation level of the display</string>
+    <string name="saturation_actions">Saturation actions</string>
+    <string name="saturation_reset">Reset saturation to default</string>
+    <string name="saturation_footer_summary">Changing the color mode in display settings will
+          override the saturation level, requiring it to be reapplied.</string>
+
+    <!-- Image preview -->
+    <string name="image_preview_content_description">Preview</string>
+    <string name="image_preview_next_page_content_description">Next</string>
+    <string name="image_preview_previous_page_content_description">Previous</string>
+
+    <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Value: <xliff:g id="v">%s</xliff:g></string>
+    <string name="custom_seekbar_default_value">by default</string>
+    <string name="custom_seekbar_default_value_to_set">Default value: <xliff:g id="v">%s</xliff:g>\nLong
+          tap to set</string>
+    <string name="custom_seekbar_default_value_is_set">Default value is set</string>
+
+    <!-- Core Control -->
+    <string name="core_control_title">Core Control</string>
+    <string name="core_control_summary">Manually enable or disable individual CPU cores</string>
+    <string name="core_control_description">Advanced CPU control. Turning off cores may save battery or thermal load, but may affect performance and stability.\n\nAt least one little core must remain online at all times.</string>
+    <string name="core_0">Core 0 (Little)</string>
+    <string name="core_1">Core 1 (Little)</string>
+    <string name="core_2">Core 2 (Big)</string>
+    <string name="core_3">Core 3 (Big)</string>
+    <string name="core_4">Core 4 (Big)</string>
+    <string name="core_5">Core 5 (Big)</string>
+    <string name="core_6">Core 6 (Big)</string>
+    <string name="core_7">Core 7 (Prime)</string>
+
+    <!-- Kernel Manager -->
+    <string name="kernel_manager_title">Kernel Manager</string>
+    <string name="kernel_manager_summary">Manage CPU frequencies and governor</string>
+    <string name="cpu_governor_title">CPU Governor</string>
+    <string name="cpu_governor_summary">Current: %s</string>
+    <string name="cpu_min_freq_title">Minimum Frequency</string>
+    <string name="cpu_max_freq_title">Maximum Frequency</string>
+    <string name="efficiency_cluster_title">Efficiency Cluster</string>
+    <string name="performance_cluster_title">Performance Cluster</string>
+    <string name="kernel_info_title">About Kernel Manager</string>
+    <string name="kernel_info_summary">Manage CPU governor and frequency scaling for all CPU clusters. Changes may affect performance and battery life.</string>
+    <string name="apply_settings">Apply Settings</string>
+    <string name="apply_on_boot_title">Apply on Boot</string>
+    <string name="apply_on_boot_summary">Automatically apply these settings when the device boots</string>
+    <string name="settings_applied">Settings applied successfully</string>
+    <string name="settings_reset">Settings reset to default</string>
+    <string name="kernel_value_unavailable">Unavailable</string>
+
+    <!-- GPU Manager -->
+    <string name="gpu_manager_title">GPU Manager</string>
+    <string name="gpu_manager_summary">Manage GPU frequencies and power settings</string>
+    <string name="gpu_freq_title">GPU Frequencies</string>
+    <string name="gpu_current_freq_title">Current Frequency</string>
+    <string name="gpu_power_title">Power Settings</string>
+    <string name="gpu_bus_split_title">Bus Split</string>
+    <string name="gpu_bus_split_summary">Enable GPU bus splitting</string>
+    <string name="gpu_thermal_title">Thermal Status</string>
+    <string name="gpu_thermal_pwrlevel_title">Thermal Power Level</string>
+    <string name="gpu_thermal_pwrlevel_summary">Current thermal power level</string>
+    <string name="gpu_temp_title">GPU Temperature</string>
+    <string name="gpu_busy_percentage_title">GPU Load</string>
+    <string name="gpu_reset_count_title">Reset Count</string>
+    <string name="gpu_preempt_count_title">Preemption Count</string>
+    <string name="gpu_settings_category">GPU Settings</string>
+    <string name="gpu_advanced_category">Advanced Settings</string>
+
+    <!-- Moto Parts -->
+    <string name="onyx_parts_title">Moto Parts</string>
+    <string name="onyx_parts_summary">Hardware controls</string>
+    <string name="onyx_parts_description">Adjust CPU, GPU, display, and speaker settings.</string>
+    <string name="onyx_dashboard_title">MOTO PARTS</string>
+    <string name="onyx_dashboard_subtitle">HARDWARE CONTROLS</string>
+    <string name="onyx_system_utilities">SYSTEM UTILITIES</string>
+    <string name="onyx_navigate_back">Navigate back</string>
+    <string name="onyx_open_feature">Open %s</string>
+    <string name="onyx_engine_content_description">Parts Engine</string>
+    <string name="onyx_hero_prompt">Status:</string>
+    <string name="onyx_hero_terminal">Ready</string>
+    <string name="onyx_supported_devices">moto g57 power</string>
+    <string name="onyx_system_performance_optimized">System is Yours</string>
+    <string name="onyx_core_control_summary">Enable or disable CPU cores</string>
+    <string name="onyx_kernel_manager_summary">Adjust CPU frequencies and governors</string>
+    <string name="onyx_gpu_manager_summary">Adjust GPU frequencies and power</string>
+    <string name="onyx_thermal_engine_summary">Choose per-app thermal profiles</string>
+    <string name="onyx_display_labs_title">Display saturation</string>
+    <string name="onyx_display_labs_summary">Adjust display color saturation</string>
+    <string name="display_features_title">Display features</string>
+    <string name="onyx_display_features_summary">CABC backlight, FPS overlay and panel info</string>
+    <string name="game_mode_title">Game mode</string>
+    <string name="onyx_game_mode_summary">Performance profile, refresh lock and bypass charging</string>
+    <string name="onyx_clear_speaker_summary">Play audio through the speaker</string>
+
+
+    <!-- Battery (Motorola mmi) -->
     <string name="battery_title">Battery</string>
+    <string name="battery_limit_title">Charge limit</string>
+    <string name="battery_limit_summary">Stop charging at a chosen level to reduce battery wear</string>
+    <string name="battery_bypass_title">Bypass charging</string>
+    <string name="battery_bypass_summary">Stop charging the battery and run the phone from the charger. Turn off to resume charging.</string>
+    <string name="battery_current_title">Charge current limit</string>
+    <string name="battery_current_summary">Slow down charging to reduce heat and battery wear. Higher levels charge slower.</string>
+    <string name="battery_current_full">Full speed</string>
+    <string name="memory_title">Memory</string>
+    <string name="onyx_memory_summary">Swappiness, cache pressure and ZRAM status</string>
+    <string name="memory_ram">RAM</string>
+    <string name="memory_available">Available</string>
+    <string name="memory_swap">Swap</string>
+    <string name="memory_swap_used">Swap used</string>
+    <string name="memory_zram_algorithm">ZRAM algorithm</string>
+    <string name="memory_zram_ratio">ZRAM compression</string>
+    <string name="memory_swappiness_title">Swappiness</string>
+    <string name="memory_swappiness_summary">How eagerly the kernel moves idle memory to swap. Higher keeps more apps cached, lower favours RAM.</string>
+    <string name="memory_cache_title">Cache pressure</string>
+    <string name="memory_cache_summary">How quickly the kernel reclaims file and directory caches. Lower keeps caches longer.</string>
+    <string name="memory_reset">Reset to defaults</string>
+    <string name="battery_health">Battery health</string>
+    <string name="battery_cycles">Cycle count</string>
+    <string name="battery_charge_type">Charge type</string>
+    <string name="battery_charge_rate">Charge rate</string>
+    <string name="onyx_battery_summary">Charge limit, bypass charging and battery health</string>
+
+    <!-- KProfiles -->
+    <string name="kprofiles_title">KProfiles</string>
+    <string name="onyx_kprofiles_summary">Kernel performance and power profiles</string>
+    <string name="kprofiles_hero_summary">Active kernel tuning profile</string>
+    <string name="kprofiles_not_supported">KProfiles kernel interface is not available</string>
+    <string name="kprofiles_auto_title">Auto KProfiles</string>
+    <string name="kprofiles_auto_summary">Automatically drop to battery profile when the screen turns off</string>
+    <string name="kprofiles_modes_header">Profile mode</string>
+    <string name="kprofiles_mode_disabled">Disabled</string>
+    <string name="kprofiles_mode_disabled_summary">Use default kernel scheduling without KProfiles overrides</string>
+    <string name="kprofiles_mode_battery">Battery</string>
+    <string name="kprofiles_mode_battery_summary">Favor efficiency and lower clocks for longer battery life</string>
+    <string name="kprofiles_mode_balanced">Balanced</string>
+    <string name="kprofiles_mode_balanced_summary">Balanced responsiveness and power consumption</string>
+    <string name="kprofiles_mode_performance">Performance</string>
+    <string name="kprofiles_mode_performance_summary">Prioritize peak responsiveness and sustained throughput</string>
+    <string name="kprofiles_info_footer">You can also add the KProfiles Quick Settings tile to cycle modes from the shade.</string>
+
+    <!-- UFS Storage Health -->
+    <string name="storage_health_title">Storage health</string>
+    <string name="onyx_storage_health_summary">UFS wear level, health and controller info</string>
+    <string name="storage_health_of_total">of %1$s used • %2$s free</string>
+    <string name="storage_ufs_details">UFS controller details</string>
+    <string name="storage_ufs_model">Storage model</string>
+    <string name="storage_ufs_rev">Firmware revision</string>
+    <string name="storage_ufs_hid_color">HID status</string>
+    <string name="storage_health_readonly_footer">Read-only UFS health telemetry. Android automatically manages background UFS maintenance while the device is idle.</string>
+
+    <!-- Live System Telemetry -->
+    <string name="telemetry_title">Live telemetry</string>
+    <string name="onyx_telemetry_summary">Real-time CPU, GPU, battery and RAM monitor</string>
+    <string name="telemetry_cpu_section">CPU clusters</string>
+    <string name="telemetry_batt_temp">Battery temp</string>
+    <string name="telemetry_power">Power draw</string>
+    <string name="telemetry_level">Level</string>
+    <string name="telemetry_voltage">Voltage</string>
+    <string name="telemetry_current">Current</string>
+
+    <!-- Per-App Refresh Rate & Profiles -->
+    <string name="refresh_rate_title">Per-app refresh rate</string>
+    <string name="onyx_refresh_rate_summary">Choose 60Hz, 90Hz or 120Hz per app</string>
+    <string name="refresh_rate_enable">Enable per-app refresh rate</string>
+    <string name="refresh_rate_summary">Automatically switch display refresh rate for configured apps</string>
+    <string name="refresh_rate_auto">Auto</string>
+    <string name="profiles_search_hint">Search apps…</string>
+    <string name="profiles_filter_all">All</string>
+    <string name="profiles_filter_configured">Configured</string>
+
+    <!-- Shortcuts -->
+    <string name="dolby_shortcut_title">Dolby Atmos</string>
+    <string name="onyx_dolby_summary">Spatial sound profiles and equalizer</string>
+    <string name="moto_gestures_title">Moto gestures</string>
+    <string name="onyx_moto_gestures_summary">Chop for torch, twist for camera and doze gestures</string>
+
+    <!-- Material 3 Expressive SettingsLib UI -->
+    <string name="custom_seekbar_reset">Reset to default</string>
+    <string name="parts_category_performance">Performance &amp; Kernel</string>
+    <string name="parts_category_display_audio">Display &amp; Audio</string>
+    <string name="parts_category_battery_storage">Battery &amp; Storage</string>
+    <string name="parts_category_gaming_profiles">Gaming &amp; Per-App Profiles</string>
+
+    <string name="kernel_cpu_category_title">CPU</string>
+    <string name="kernel_gpu_category_title">GPU</string>
+    <string name="kernel_general_category_title">General</string>
+    <string name="kernel_reset_title">Reset to defaults</string>
+    <string name="kernel_core_control_summary">%1$d of %2$d cores online</string>
+    <string name="kernel_core_title">Core %d</string>
+    <string name="kernel_core_always_on">Always online</string>
+    <string name="kernel_core_online">Online</string>
+    <string name="kernel_core_offline">Offline</string>
+    <string name="kernel_core_min_little_toast">At least 1 little core must remain online</string>
+
+    <string name="gpu_min_freq_title">Minimum frequency</string>
+    <string name="gpu_max_freq_title">Maximum frequency</string>
+    <string name="gpu_governor_title">GPU governor</string>
+    <string name="gpu_status_title">Live GPU status</string>
+
+    <string name="battery_controls_category">Charging controls</string>
+    <string name="battery_limit_level_title">Stop charging at</string>
+    <string name="battery_status_title">Battery health &amp; status</string>
+    <string name="battery_apply_on_boot_summary">Restore charge limit, bypass and current limit on boot</string>
+
+    <string name="memory_status_category">Memory &amp; ZRAM status</string>
+    <string name="memory_status_title">Live memory</string>
+    <string name="memory_tuning_category">VM tuning</string>
+
+    <string name="saturation_preset_title">Quick presets</string>
+    <string name="saturation_preset_natural">Natural</string>
+    <string name="saturation_preset_default">Default</string>
+    <string name="saturation_preset_vibrant">Vibrant</string>
+
+    <string name="clear_speaker_enable">Play speaker cleaner</string>
+    <string name="clear_speaker_running">Playing audio sweep (%1$ds remaining)</string>
+
+    <string name="storage_capacity_title">Internal storage</string>
+    <string name="storage_manual_gc_title">Run manual UFS garbage collection</string>
+    <string name="storage_manual_gc_summary">Trigger UFS controller cleanup to reclaim fragmented flash blocks</string>
+    <string name="storage_manual_gc_triggered">UFS manual GC triggered</string>
+    <string name="storage_manual_gc_failed">Manual GC not supported by controller</string>
+
+    <string name="telemetry_gpu_section">GPU</string>
+    <string name="telemetry_battery_section">Battery</string>
+    <string name="telemetry_memory_section">Memory &amp; ZRAM</string>
+
+    <!-- Xiaomi Parts / Breeze specifics -->
+    <string name="parts_title">Xiaomi Parts</string>
+    <string name="parts_summary">Device hardware, kernel and performance controls</string>
+    <string name="breeze_parts_description">Tune CPU and GPU clocks, Xiaomi thermal profiles, touch response, display saturation, charging and telemetry.</string>
+    <string name="breeze_core_control_summary">Enable or disable individual CPU cores</string>
+    <string name="breeze_kernel_manager_summary">CPU cluster frequencies and governors</string>
+    <string name="breeze_gpu_manager_summary">Adreno GPU clocks, governor and bus split</string>
+    <string name="breeze_telemetry_summary">Real-time CPU, GPU, FPS, battery and RAM monitor</string>
+    <string name="breeze_thermal_engine_summary">Xiaomi mi_thermald global and per-app profiles</string>
+    <string name="breeze_refresh_rate_summary">Live FPS monitor and 60/90/120Hz per-app overrides</string>
+    <string name="breeze_touch_summary">Edge grip rejection and wake gestures</string>
+    <string name="breeze_display_labs_title">Display saturation</string>
+    <string name="breeze_display_labs_summary">Adjust display color saturation and QS tile</string>
+    <string name="breeze_dolby_summary">Spatial sound profiles and equalizer</string>
+    <string name="breeze_clear_speaker_summary">Play audio sweep to eject dust and water</string>
+    <string name="breeze_battery_summary">Night charging, bypass charging and battery health</string>
+    <string name="breeze_memory_summary">Swappiness, cache pressure and ZRAM status</string>
+    <string name="breeze_storage_health_summary">UFS wear level, health and controller info</string>
+
+    <!-- Night Charging & FPS -->
     <string name="night_charging_title">Night charging</string>
     <string name="night_charging_summary" formatted="false">Hold the battery near 80% during overnight charging</string>
-    <string name="display_title">Display</string>
     <string name="measured_fps_title">Measured frame rate</string>
     <string name="measured_fps_summary">%1$s fps · Tap to refresh</string>
     <string name="unavailable">Unavailable</string>
-    <string name="write_failed">Couldn’t change night charging</string>
+    <string name="write_failed">Failed to update kernel node</string>
+    <string name="telemetry_display_section">Display</string>
+
+    <!-- Xiaomi Thermal Daemon -->
+    <string name="thermal_xiaomi_section">Xiaomi Thermal Daemon (mi_thermald)</string>
+    <string name="thermal_global_mode_title">Global thermal profile</string>
+    <string name="thermal_boost_title">Thermal boost</string>
+    <string name="thermal_boost_summary">Allow temporary headroom during sustained heavy loads</string>
+    <string name="thermal_balance_title">Thermal balance mode</string>
+    <string name="thermal_balance_summary">Balance skin temperature against sustained performance</string>
+
+    <!-- Xiaomi Touch Control -->
+    <string name="touch_title">Touch &amp; gestures</string>
+    <string name="touch_xiaomi_section">Xiaomi touchscreen tuning</string>
+    <string name="touch_grip_title">Edge grip rejection</string>
+    <string name="touch_grip_portrait">Disabled / Portrait (0°)</string>
+    <string name="touch_grip_landscape_90">Landscape (90°)</string>
+    <string name="touch_grip_landscape_270">Landscape (270°)</string>
+    <string name="touch_dt2w_title">Double tap to wake</string>
+    <string name="touch_dt2w_summary">Wake the screen by double-tapping when off</string>
+    <string name="touch_footer_summary">Controls Xiaomi touchscreen grip rejection via sys.tp.grip_enable and system wake gesture settings.</string>
 </resources>
+

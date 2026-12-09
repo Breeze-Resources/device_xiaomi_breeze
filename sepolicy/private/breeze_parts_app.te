@@ -1,7 +1,48 @@
 typeattribute breeze_parts_app coredomain;
+typeattribute breeze_parts_app mlstrustedsubject;
 
 app_domain(breeze_parts_app)
 
 allow breeze_parts_app app_api_service:service_manager find;
+allow breeze_parts_app activity_service:service_manager find;
+allow breeze_parts_app activity_task_service:service_manager find;
+allow breeze_parts_app audio_service:service_manager find;
+allow breeze_parts_app audioserver_service:service_manager find;
+allow breeze_parts_app mediaserver_service:service_manager find;
+allow breeze_parts_app mediaextractor_service:service_manager find;
+allow breeze_parts_app mediametrics_service:service_manager find;
+allow breeze_parts_app netstats_service:service_manager find;
+allow breeze_parts_app usagestats_service:service_manager find;
+allow breeze_parts_app power_service:service_manager find;
+allow breeze_parts_app display_service:service_manager find;
+
 allow breeze_parts_app system_app_data_file:dir create_dir_perms;
 allow breeze_parts_app system_app_data_file:file create_file_perms;
+allow breeze_parts_app system_app_data_file:lnk_file create_file_perms;
+
+# SurfaceFlinger saturation control
+allow breeze_parts_app surfaceflinger_service:service_manager find;
+binder_call(breeze_parts_app, surfaceflinger)
+
+# CPU core control and cpufreq
+allow breeze_parts_app sysfs_devices_system_cpu:dir search;
+allow breeze_parts_app sysfs_devices_system_cpu:file rw_file_perms;
+allow breeze_parts_app sysfs_devices_system_cpu:lnk_file read;
+
+# Memory & touch props
+set_prop(breeze_parts_app, parts_prop)
+get_prop(breeze_parts_app, parts_prop)
+set_prop(breeze_parts_app, tp_grip_prop)
+get_prop(breeze_parts_app, tp_grip_prop)
+
+# ZRAM status
+allow breeze_parts_app sysfs_zram:dir r_dir_perms;
+allow breeze_parts_app sysfs_zram:file r_file_perms;
+
+# UFS Storage Health
+allow breeze_parts_app sysfs_ufs_health:dir r_dir_perms;
+allow breeze_parts_app sysfs_ufs_health:file rw_file_perms;
+
+# Xiaomi Thermal & sensors telemetry
+allow breeze_parts_app sysfs_thermal:dir r_dir_perms;
+allow breeze_parts_app sysfs_thermal:file rw_file_perms;

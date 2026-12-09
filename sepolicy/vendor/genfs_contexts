@@ -26,3 +26,9 @@ genfscon sysfs /devices/platform/goodix_ts.0/wakeup u:object_r:sysfs_wakeup:s0
 
 # Xiaomi Parts
 genfscon sysfs /devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:qcom,battery_charger/power_supply/battery/night_charging u:object_r:vendor_sysfs_breeze_night_charging:s0
+
+# UFS Storage Health
+genfscon sysfs /devices/platform/soc/1d84000.ufshc/health_descriptor u:object_r:sysfs_ufs_health:s0
+genfscon sysfs /devices/platform/soc/1d84000.ufshc/string_descriptors u:object_r:sysfs_ufs_health:s0
+genfscon sysfs /devices/platform/soc/1d84000.ufshc/ufshid u:object_r:sysfs_ufs_health:s0
+genfscon sysfs /devices/platform/soc/1d84000.ufshc/manual_gc u:object_r:sysfs_ufs_health:s0

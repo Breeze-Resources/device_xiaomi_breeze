@@ -1,0 +1,11 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+# System-side init triggers for BreezeParts.
+
+on property:sys.parts.mem.swappiness=*
+    write /proc/sys/vm/swappiness ${sys.parts.mem.swappiness}
+
+on property:sys.parts.mem.cache=*
+    write /proc/sys/vm/vfs_cache_pressure ${sys.parts.mem.cache}

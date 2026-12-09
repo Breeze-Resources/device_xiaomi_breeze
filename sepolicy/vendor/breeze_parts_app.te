@@ -1,10 +1,28 @@
 type vendor_sysfs_breeze_night_charging, fs_type, sysfs_type;
 allow vendor_init vendor_sysfs_breeze_night_charging:file setattr;
 
-allow breeze_parts_app vendor_sysfs_battery_supply:dir search;
-allow breeze_parts_app vendor_sysfs_battery_supply:lnk_file read;
+# Xiaomi battery & charging
+allow breeze_parts_app vendor_sysfs_battery_supply:dir r_dir_perms;
+allow breeze_parts_app vendor_sysfs_battery_supply:lnk_file r_file_perms;
+allow breeze_parts_app vendor_sysfs_battery_supply:file rw_file_perms;
+allow breeze_parts_app vendor_sysfs_qcom_battery:dir r_dir_perms;
+allow breeze_parts_app vendor_sysfs_qcom_battery:lnk_file r_file_perms;
+allow breeze_parts_app vendor_sysfs_qcom_battery:file rw_file_perms;
 allow breeze_parts_app vendor_sysfs_breeze_night_charging:file { getattr open read write };
 
+# Live measured FPS & graphics
 allow breeze_parts_app vendor_sysfs_graphics:dir search;
 allow breeze_parts_app vendor_sysfs_graphics:lnk_file read;
 allow breeze_parts_app vendor_sysfs_graphics:file { getattr open read };
+
+# GPU (KGSL) control and telemetry
+allow breeze_parts_app vendor_sysfs_kgsl:dir r_dir_perms;
+allow breeze_parts_app vendor_sysfs_kgsl:file rw_file_perms;
+allow breeze_parts_app vendor_sysfs_kgsl:lnk_file r_file_perms;
+allow breeze_parts_app vendor_sysfs_kgsl_gpuclk:file rw_file_perms;
+allow breeze_parts_app vendor_sysfs_kgsl_gpu_model:file r_file_perms;
+hal_client_domain(breeze_parts_app, vendor_hal_qspmhal)
+
+# CPU frequency limits via msm_performance freq QoS
+allow breeze_parts_app vendor_sysfs_msm_perf:dir r_dir_perms;
+allow breeze_parts_app vendor_sysfs_msm_perf:file rw_file_perms;

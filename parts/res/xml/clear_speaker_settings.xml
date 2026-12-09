@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/clear_speaker_title">
+
+    <com.android.settingslib.widget.TopIntroPreference
+        android:key="clear_speaker_intro"
+        android:title="@string/clear_speaker_summary" />
+
+    <com.android.settingslib.widget.MainSwitchPreference
+        android:key="clear_speaker_switch"
+        android:title="@string/clear_speaker_enable"
+        android:persistent="false" />
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="clear_speaker_footer"
+        android:title="@string/clear_speaker_description"
+        android:selectable="false" />
+
+</PreferenceScreen>

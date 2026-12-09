@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/refresh_rate_title">
+
+    <com.android.settingslib.widget.TopIntroPreference
+        android:key="refresh_rate_intro"
+        android:title="@string/refresh_rate_summary" />
+
+    <Preference
+        android:key="measured_fps"
+        android:icon="@drawable/ic_speed"
+        android:title="@string/measured_fps_title"
+        android:persistent="false" />
+
+    <com.android.settingslib.widget.MainSwitchPreference
+        android:key="refresh_rate_enable"
+        android:title="@string/refresh_rate_enable"
+        android:persistent="false" />
+
+    <PreferenceCategory
+        android:key="refresh_rate_apps"
+        android:title="@string/thermal_apps_title" />
+
+</PreferenceScreen>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:title="@string/kernel_manager_title">
+
+    <com.android.settingslib.widget.TopIntroPreference
+        android:key="kernel_intro"
+        android:title="@string/kernel_info_summary" />
+
+    <PreferenceCategory
+        android:key="kernel_cpu_category"
+        android:title="@string/kernel_cpu_category_title">
+
+        <com.android.settingslib.widget.SegmentedButtonPreference
+            android:key="kernel_cpu_cluster"
+            android:persistent="false" />
+
+        <ListPreference
+            android:key="kernel_cpu_min"
+            android:icon="@drawable/ic_speed"
+            android:title="@string/cpu_min_freq_title"
+            android:persistent="false" />
+
+        <ListPreference
+            android:key="kernel_cpu_max"
+            android:icon="@drawable/ic_speed"
+            android:title="@string/cpu_max_freq_title"
+            android:persistent="false" />
+
+        <ListPreference
+            android:key="kernel_cpu_governor"
+            android:icon="@drawable/ic_tune"
+            android:title="@string/cpu_governor_title"
+            android:dialogTitle="@string/cpu_governor_title"
+            android:persistent="false" />
+
+        <Preference
+            android:key="kernel_core_control"
+            android:icon="@drawable/ic_cpu_core"
+            android:title="@string/core_control_title"
+            android:persistent="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="kernel_general_category"
+        android:title="@string/kernel_general_category_title">
+
+        <SwitchPreferenceCompat
+            android:key="km_apply_on_boot"
+            android:icon="@drawable/ic_restart"
+            android:title="@string/apply_on_boot_title"
+            android:summary="@string/apply_on_boot_summary"
+            android:persistent="false" />
+
+        <com.android.settingslib.widget.ButtonPreference
+            android:key="kernel_reset"
+            android:title="@string/kernel_reset_title"
+            android:gravity="end"
+            app:buttonPreferenceType="outline"
+            app:buttonPreferenceSize="normal" />
+
+    </PreferenceCategory>
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="kernel_footer"
+        android:title="@string/kernel_info_summary"
+        android:selectable="false" />
+
+</PreferenceScreen>
