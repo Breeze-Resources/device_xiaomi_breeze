@@ -1,0 +1,6 @@
+;; BreezeParts has no equivalent domain in the 202504 policy.
+(type new_objects)
+(typeattribute new_objects)
+(typeattributeset new_objects
+  (new_objects
+    breeze_parts_app))
